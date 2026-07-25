@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python *)",
+      "Bash(dir *)",
+      "Bash(rmdir *)",
+      "Bash(mkdir *)",
+      "Bash(@echo *)",
+      "Bash(taskkill *)",
+      "Bash(curl *)",
+      "Bash(findstr *)",
+      "Bash(timeout *)",
+      "Bash(start *)",
+      "Bash(pip install *)",
+      "Bash(@curl *)",
+      "Bash(start-sleep *)",
+      "Bash(del *)",
+      "Bash(ipconfig)",
+      "Bash(start-process *)",
+      "Bash(type *)",
+      "Bash(netsh *)",
+      "Bash(netstat *)",
+      "Bash(tasklist)",
+      "Bash(powershell *)",
+      "Bash(ren *)",
+      "Bash(wt *)"
+    ]
+  },
+  "$version": 3
+}

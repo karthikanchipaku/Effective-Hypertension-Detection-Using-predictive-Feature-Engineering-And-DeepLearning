@@ -1,0 +1,450 @@
+================================================================================
+HYPERWATCH AI - COMPLETE FILE LOCATIONS INDEX
+================================================================================
+Generated: 2026-04-04
+Project Root: E:\4th year project\
+Main Application: E:\4th year project\hypertension_detection\
+================================================================================
+
+OUTPUT FILES CREATED FOR YOU:
+==============================
+
+1. COMPLETE_SOURCE_CODE.txt
+   Location: E:\4th year project\COMPLETE_SOURCE_CODE.txt
+   Contains: config.py + api/app.py (main Flask server)
+
+2. COMPLETE_SOURCE_CODE_PART2.txt
+   Location: E:\4th year project\COMPLETE_SOURCE_CODE_PART2.txt
+   Contains: api_style_endpoint.py, export.py, database modules
+
+3. DATASET_INFORMATION.txt
+   Location: E:\4th year project\DATASET_INFORMATION.txt
+   Contains: All dataset locations, features, and processing pipeline
+
+================================================================================
+COMPLETE SOURCE CODE FILE LOCATIONS
+================================================================================
+
+PYTHON FILES (20 total):
+=========================
+
+1. Configuration
+   File: config.py
+   Location: E:\4th year project\hypertension_detection\config.py
+   Purpose: System configuration, class definitions, feature names, Flask settings
+
+2. Flask API Server (Main Application)
+   File: api/app.py
+   Location: E:\4th year project\hypertension_detection\api\app.py
+   Purpose: Main Flask server with all API endpoints, prediction pipeline, model loading
+
+3. API Style Endpoint
+   File: api/api_style_endpoint.py
+   Location: E:\4th year project\hypertension_detection\api\api_style_endpoint.py
+   Purpose: Alternative API endpoint with different model set
+
+4. PDF Export Module
+   File: api/export.py
+   Location: E:\4th year project\hypertension_detection\api\export.py
+   Purpose: PDF report generation using reportlab
+
+5. Database Module
+   File: database/database.py
+   Location: E:\4th year project\hypertension_detection\database\database.py
+   Purpose: SQLite database for prediction history storage
+
+6. Database Init
+   File: database/__init__.py
+   Location: E:\4th year project\hypertension_detection\database\__init__.py
+   Purpose: Database module initialization and exports
+
+7. Data Loading
+   File: preprocessing/load_data.py
+   Location: E:\4th year project\hypertension_detection\preprocessing\load_data.py
+   Purpose: Load and merge PhysioNet CSV files, synthetic data generation
+
+8. Feature Engineering
+   File: preprocessing/feature_engineering.py
+   Location: E:\4th year project\hypertension_detection\preprocessing\feature_engineering.py
+   Purpose: Extract HRV, PPG, activity features from raw signals
+
+9. Labeling
+   File: preprocessing/labeling.py
+   Location: E:\4th year project\hypertension_detection\preprocessing\labeling.py
+   Purpose: Assign hypertension labels based on JNC 7 guidelines, SMOTE
+
+10. Preprocessing Init
+    File: preprocessing/__init__.py
+    Location: E:\4th year project\hypertension_detection\preprocessing\__init__.py
+    Purpose: Preprocessing module initialization and exports
+
+11. Balanced Training Script
+    File: train_balanced.py
+    Location: E:\4th year project\hypertension_detection\train_balanced.py
+    Purpose: Train 5 ML models with SMOTE and class weights
+
+12. PyTorch GPU Training Script
+    File: train_pytorch_gpu.py
+    Location: E:\4th year project\hypertension_detection\train_pytorch_gpu.py
+    Purpose: Train LSTM model on GPU + 5 ML models
+
+13. PyTorch Prediction Script
+    File: predict_pytorch.py
+    Location: E:\4th year project\hypertension_detection\predict_pytorch.py
+    Purpose: Load and use trained PyTorch models for inference
+
+TEST FILES (6 total):
+=====================
+
+14. Test API
+    File: tests/test_api.py
+    Location: E:\4th year project\hypertension_detection\tests\test_api.py
+    Purpose: Test Flask API endpoints
+
+15. Test Database
+    File: tests/test_database.py
+    Location: E:\4th year project\hypertension_detection\tests\test_database.py
+    Purpose: Test SQLite database operations
+
+16. Test Export
+    File: tests/test_export.py
+    Location: E:\4th year project\hypertension_detection\tests\test_export.py
+    Purpose: Test PDF export functionality
+
+17. Test Model
+    File: tests/test_model.py
+    Location: E:\4th year project\hypertension_detection\tests\test_model.py
+    Purpose: Test ML model loading and predictions
+
+18. Test Preprocessing
+    File: tests/test_preprocessing.py
+    Location: E:\4th year project\hypertension_detection\tests\test_preprocessing.py
+    Purpose: Test data loading, feature engineering, labeling
+
+19. Test Config
+    File: tests/conftest.py
+    Location: E:\4th year project\hypertension_detection\tests\conftest.py
+    Purpose: Pytest configuration
+
+20. Tests Init
+    File: tests/__init__.py
+    Location: E:\4th year project\hypertension_detection\tests\__init__.py
+    Purpose: Tests module initialization
+
+FRONTEND FILES:
+===============
+
+JavaScript (1 file):
+21. Dashboard JavaScript
+    File: static/js/dashboard-v2.js
+    Location: E:\4th year project\hypertension_detection\static\js\dashboard-v2.js
+    Purpose: Client-side dashboard logic, mode switching, real-time updates
+
+HTML Templates (5 files):
+22. Main Dashboard
+    File: templates/index.html
+    Location: E:\4th year project\hypertension_detection\templates\index.html
+    Purpose: Main dashboard UI with 3 modes (Live/Demo/Manual)
+
+23. Demo Page
+    File: templates/demo.html
+    Location: E:\4th year project\hypertension_detection\templates\demo.html
+
+24. Test API Style Page
+    File: templates/test_api_style.html
+    Location: E:\4th year project\hypertension_detection\templates\test_api_style.html
+
+25. Test Live Mode Page
+    File: templates/test_live_mode.html
+    Location: E:\4th year project\hypertension_detection\templates\test_live_mode.html
+
+26. Test Mode Switch Page
+    File: templates/test-mode-switch.html
+    Location: E:\4th year project\hypertension_detection\templates\test-mode-switch.html
+
+CSS Files (2 files):
+27. Main Stylesheet
+    File: static/css/style.css
+    Location: E:\4th year project\hypertension_detection\static\css\style.css
+
+28. Fixed Stylesheet
+    File: static/css/style-fixed.css
+    Location: E:\4th year project\hypertension_detection\static\css\style-fixed.css
+
+================================================================================
+DATASET FILE LOCATIONS
+================================================================================
+
+PROCESSED DATASETS (Small, Viewable):
+======================================
+
+1. features.csv (66 rows, 23 columns)
+   Location: E:\4th year project\hypertension_detection\dataset\processed\features.csv
+   Size: ~15 KB
+   Content: Engineered features from raw signals
+
+2. final_dataset.csv (66 rows, 24 columns)
+   Location: E:\4th year project\hypertension_detection\dataset\processed\final_dataset.csv
+   Size: ~16 KB
+   Content: Features + hypertension labels
+
+PROCESSED DATASETS (Large, Not Viewable in Text):
+==================================================
+
+3. merged_data.csv
+   Location: E:\4th year project\hypertension_detection\dataset\processed\merged_data.csv
+   Size: ~71.41 MB
+   Content: Raw signal data merged with subject info
+   Note: TOO LARGE TO DISPLAY - Use Excel or pandas to view
+
+4. processed_dataset.csv
+   Location: E:\4th year project\hypertension_detection\dataset\processed\processed_dataset.csv
+   Size: ~168.63 MB
+   Content: Fully processed dataset
+   Note: TOO LARGE TO DISPLAY - Use Excel or pandas to view
+
+RAW DATASETS (PhysioNet CSV Files):
+====================================
+
+Location: E:\4th year project\hypertension_detection\dataset\raw\
+
+Total: 67 files
+- 66 subject files (s1-s22 × sit/walk/run)
+- 1 subjects_info.csv
+
+Pattern: E:\4th year project\hypertension_detection\dataset\raw\s{1-22}_{sit,walk,run}.csv
+
+Examples:
+E:\4th year project\hypertension_detection\dataset\raw\s1_sit.csv
+E:\4th year project\hypertension_detection\dataset\raw\s1_walk.csv
+E:\4th year project\hypertension_detection\dataset\raw\s1_run.csv
+...
+E:\4th year project\hypertension_detection\dataset\raw\s22_run.csv
+E:\4th year project\hypertension_detection\dataset\raw\subjects_info.csv
+
+PULSE DATASET (Duplicate Location):
+====================================
+
+Location: E:\4th year project\dataset\pulse_dataset\csv_files\
+
+Same 67 files as above:
+E:\4th year project\dataset\pulse_dataset\csv_files\s1_sit.csv
+E:\4th year project\dataset\pulse_dataset\csv_files\s1_walk.csv
+...
+E:\4th year project\dataset\pulse_dataset\csv_files\s22_run.csv
+E:\4th year project\dataset\pulse_dataset\csv_files\subjects_info.csv
+
+================================================================================
+MODEL FILE LOCATIONS
+================================================================================
+
+ML Models (Traditional):
+=========================
+
+Location: E:\4th year project\hypertension_detection\models\
+
+3-Class Models (Current):
+- ml_random_forest_3class.pkl
+- ml_xgboost_3class.pkl
+- ml_gradient_boosting_3class.pkl
+- ml_decision_tree_3class.pkl
+- ml_logistic_regression_3class.pkl
+- feature_scaler_3class.pkl
+
+Original Models:
+- ml_random_forest.pkl
+- ml_xgboost.pkl
+- ml_gradient_boosting.pkl
+- ml_decision_tree.pkl
+- ml_logistic_regression.pkl
+- feature_scaler.pkl
+
+API Style Models:
+- ml_random_forest_api_style.pkl
+- ml_logistic_regression_api_style.pkl
+- feature_scaler_api_style.pkl
+
+Metadata:
+- model_metadata.json
+
+PyTorch LSTM Models:
+=====================
+
+Location: E:\4th year project\hypertension_detection\models_pytorch\
+
+- lstm_best.pth (PyTorch LSTM model)
+- feature_scaler.pkl (Feature scaler)
+- ml_random_forest.pkl
+- ml_xgboost.pkl
+- ml_gradient_boosting.pkl
+- ml_decision_tree.pkl
+- ml_logistic_regression.pkl
+- model_metadata_pytorch.json
+
+================================================================================
+DATABASE FILE LOCATION
+================================================================================
+
+SQLite Database:
+- Location: E:\4th year project\hypertension_detection\database\hypertension.db
+- Purpose: Stores prediction history
+- Auto-created on first run
+
+Simple Predictions Database:
+- Location: E:\4th year project\simple_predictions.db
+- Purpose: Alternative/simple prediction storage
+
+================================================================================
+DOCUMENTATION FILES
+================================================================================
+
+Root Documentation:
+- E:\4th year project\AUDIT_REPORT.md
+- E:\4th year project\FINAL_PREDICTION_FIX.md
+- E:\4th year project\PROBLEM_STATEMENT.md
+- E:\4th year project\QUICK_START_FIXED.md
+- E:\4th year project\STATUS_REPORT.md
+- E:\4th year project\TROUBLESHOOTING.md
+
+Academic Documents:
+- E:\4th year project\EFFECTIVE HYPERTENSION DETECTION USING PREDICTIVE FEATURE ENGINEERING AND DEEP LEARNING (1) (1).pdf
+- E:\4th year project\EFFECTIVE HYPERTENSION DETECTION USING PREDICTIVE FEATURE ENGINEERING AND DEEP LEARNING.docx
+- E:\4th year project\Hypertension_Project_Abstract_Architecture_Requirements.pdf
+
+Application Documentation:
+- E:\4th year project\hypertension_detection\README.md
+- E:\4th year project\hypertension_detection\requirements.txt
+
+================================================================================
+LOG FILES
+================================================================================
+
+- E:\4th year project\hypertension_detection\logs\api.log
+- E:\4th year project\hypertension_detection\logs\startup.log
+
+================================================================================
+CONFIGURATION FILES
+================================================================================
+
+- E:\4th year project\.qwen\settings.json (Qwen Code settings)
+
+================================================================================
+HOW TO VIEW DATASETS
+================================================================================
+
+For small CSV files (features.csv, final_dataset.csv):
+- Open directly in any text editor
+- Or open in Excel/Google Sheets
+
+For large CSV files (merged_data.csv, processed_dataset.csv):
+- Use Python:
+  import pandas as pd
+  df = pd.read_csv('E:\\4th year project\\hypertension_detection\\dataset\\processed\\merged_data.csv')
+  print(df.head())
+  print(df.shape)
+
+- Or use Excel (may be slow for 168MB file)
+- Or use database tools like DB Browser for SQLite
+
+For raw signal files:
+- Each file contains 5000 rows of signal data
+- Open in Python:
+  import pandas as pd
+  df = pd.read_csv('E:\\4th year project\\hypertension_detection\\dataset\\raw\\s1_sit.csv')
+  print(df.head())
+
+================================================================================
+COMPLETE PROJECT STRUCTURE
+================================================================================
+
+E:\4th year project\
+├── COMPLETE_SOURCE_CODE.txt (THIS FILE)
+├── COMPLETE_SOURCE_CODE_PART2.txt
+├── DATASET_INFORMATION.txt
+├── FILE_LOCATIONS_INDEX.txt (THIS FILE)
+├── AUDIT_REPORT.md
+├── FINAL_PREDICTION_FIX.md
+├── PROBLEM_STATEMENT.md
+├── QUICK_START_FIXED.md
+├── STATUS_REPORT.md
+├── TROUBLESHOOTING.md
+├── simple_predictions.db
+├── [Academic PDFs and DOCX]
+│
+├── -p\ (empty)
+├── .qwen\
+│   └── settings.json
+│
+├── dataset\
+│   └── pulse_dataset\
+│       └── csv_files\ (67 CSV files)
+│
+└── hypertension_detection\
+    ├── config.py
+    ├── train_balanced.py
+    ├── train_pytorch_gpu.py
+    ├── predict_pytorch.py
+    ├── requirements.txt
+    ├── README.md
+    │
+    ├── api\
+    │   ├── app.py
+    │   ├── api_style_endpoint.py
+    │   └── export.py
+    │
+    ├── database\
+    │   ├── database.py
+    │   ├── __init__.py
+    │   └── hypertension.db
+    │
+    ├── preprocessing\
+    │   ├── load_data.py
+    │   ├── feature_engineering.py
+    │   ├── labeling.py
+    │   └── __init__.py
+    │
+    ├── dataset\
+    │   ├── raw\ (67 CSV files)
+    │   └── processed\
+    │       ├── features.csv
+    │       ├── final_dataset.csv
+    │       ├── merged_data.csv (71MB)
+    │       └── processed_dataset.csv (168MB)
+    │
+    ├── models\ (37 model files)
+    ├── models_pytorch\ (8 model files)
+    │
+    ├── static\
+    │   ├── css\ (2 CSS files)
+    │   ├── js\ (1 JS file)
+    │   └── images\ (charts, matrices)
+    │
+    ├── templates\ (5 HTML files)
+    ├── tests\ (6 test files)
+    └── logs\ (2 log files)
+
+================================================================================
+SUMMARY
+================================================================================
+
+Total Python Files: 20
+Total JavaScript Files: 1
+Total HTML Files: 5
+Total CSS Files: 2
+Total Raw Dataset Files: 67 (× 2 locations = 134)
+Total Processed Dataset Files: 4
+Total Model Files: 37+ (ML + LSTM)
+Total Test Files: 6
+Total Documentation Files: 9
+
+All source code has been compiled into:
+- E:\4th year project\COMPLETE_SOURCE_CODE.txt
+- E:\4th year project\COMPLETE_SOURCE_CODE_PART2.txt
+
+All dataset information in:
+- E:\4th year project\DATASET_INFORMATION.txt
+
+All file locations in:
+- E:\4th year project\FILE_LOCATIONS_INDEX.txt (this file)
+
+================================================================================
